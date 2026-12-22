@@ -8,7 +8,7 @@ import { FiveKSection } from "@/app/components/FiveKSection";
 export const metadata: Metadata = {
   title: "Get Involved | HAVEN Free Clinic",
   description:
-    "Volunteer at HAVEN Free Clinic or support our mission through donations. Board Director applications are open now and close December 1st.",
+    "Volunteer at HAVEN Free Clinic or support our mission through donations. Spring Volunteer Recruitment 2027 applications are open now and close January 4th.",
   robots: { index: false, follow: false },
 };
 

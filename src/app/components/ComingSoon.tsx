@@ -102,17 +102,17 @@ export function ComingSoon() {
           </Link>
         </div>
 
-        {/* Recruitment note */}
+        {/* Volunteer recruitment note */}
         <p className="mt-8 font-['Poppins',sans-serif] text-[#334155] text-[14px] md:text-[15px] text-center leading-relaxed max-w-xl">
           <span className="font-semibold text-[#00356b]">
-            Board Director Recruitment 2027 is now open.
+            Spring Volunteer Recruitment 2027 is now open.
           </span>{" "}
-          Applications are due Tuesday, December 1st at 11:59 PM EST.{" "}
+          Applications are due Monday, January 4th at 11:59 PM EST.{" "}
           <Link
             href="/get-involved"
             className="text-[#00356b] font-semibold underline hover:no-underline"
           >
-            See director details
+            See volunteer details
           </Link>
           .
         </p>
