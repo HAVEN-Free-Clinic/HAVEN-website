@@ -2,7 +2,7 @@ import { HavenLogo } from "@/app/components/HavenLogo";
 import Link from "next/link";
 import { CalendarClock } from "lucide-react";
 import { Phrase } from "@/app/components/Phrase";
-import { SITE_CREDITS } from "@/lib/credits";
+import { FOOTER_CREDITS } from "@/lib/credits";
 import { STAFF_PORTAL_URL } from "@/lib/links";
 import { CLINIC, CLINIC_ADDRESS_LINES, CLINIC_HOURS } from "@/lib/site";
 
@@ -123,10 +123,7 @@ export function Footer() {
           {/* Site credit. Kept to one quiet line; the full version is /about/credits. */}
           <p className="mt-6 font-['Poppins',sans-serif] text-white/60 text-[12px] md:text-[13px] leading-relaxed">
             Website by{" "}
-            <span className="notranslate">
-              {SITE_CREDITS.slice(0, -1).join(", ")}, and {SITE_CREDITS.at(-1)}
-            </span>
-            , with Design for America at Yale.{" "}
+            <span className="notranslate">{FOOTER_CREDITS}</span> with Design for America at Yale.{" "}
             <Link
               href="/about/credits"
               className="underline hover:text-white transition-colors"
