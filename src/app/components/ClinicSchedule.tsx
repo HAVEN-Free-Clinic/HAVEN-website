@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { Calendar, Phone, Stethoscope } from "lucide-react";
+import { HUB_ORIGIN } from "@/lib/hub";
 import { CALLBACK_WINDOW, CLINIC_HOURS } from "@/lib/site";
 
 /* ─── Types ─── */
@@ -22,17 +23,7 @@ interface ClinicDay {
  * client bundle -- so every visitor was shipped a live Airtable credential in
  * order to render four dates. The Hub endpoint is public and read-only and needs
  * no token at all.
- *
- * Hard-coded default rather than a required env var, deliberately. The old
- * Airtable vars were never set in the deploy workflow, so the section silently
- * showed its fallback in production for as long as it existed. A public URL is
- * not a secret, so the working value belongs in the source where it cannot be
- * forgotten; the env var stays as an override for pointing a preview build at
- * staging.
  */
-const HUB_ORIGIN =
-  process.env.NEXT_PUBLIC_HAVEN_HUB_URL ?? "https://hub.havenfreeclinic.org";
-
 const SCHEDULE_URL = `${HUB_ORIGIN}/api/public/clinic-days?limit=4`;
 
 /** The clinic runs one session a week, at the same hours every week. */
