@@ -56,7 +56,7 @@ export const FAQ_ENTRIES: FaqEntry[] = [
   {
     question: "Where is the clinic located?",
     answer:
-      "HAVEN Free Clinic is at 800 Howard Avenue, New Haven, CT 06519, in the Yale Physicians Building. Free parking is available in the Howard Avenue Garage, to the left of the building.",
+      "HAVEN Free Clinic is at 800 Howard Avenue, New Haven, CT 06519, in the Yale Physicians Building. Free parking is available in the Howard Avenue Garage, attached to the building at 790 Howard Ave.",
   },
   {
     question: "Do I have to pay for anything?",

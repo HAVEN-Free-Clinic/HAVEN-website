@@ -75,6 +75,7 @@ const ROUTES: Route[] = [
   { path: "/about/newsletter", priority: 0.6, changeFrequency: "monthly" },
   { path: "/about/news", priority: 0.5, changeFrequency: "monthly" },
   { path: "/about/endowment", priority: 0.4, changeFrequency: "yearly" },
+  { path: "/about/credits", priority: 0.2, changeFrequency: "yearly" },
   { path: "/milestones", priority: 0.5, changeFrequency: "yearly" },
 ];
 

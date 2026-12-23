@@ -1,10 +1,9 @@
 import Link from "next/link";
-import { CalendarX, Phone } from "lucide-react";
+import { CalendarX } from "lucide-react";
 
 /*
- * The no-show policy also appears in the Visitor Guide (full version), the
- * FAQs, and MyChart. Keep the "3 or more consecutive" threshold identical in
- * all four places.
+ * The no-show policy itself is stated in the Visitor Guide (full version), the
+ * FAQs, and MyChart. This section only points to it.
  */
 
 export function AppointmentPolicy() {
@@ -27,46 +26,23 @@ export function AppointmentPolicy() {
             </h2>
           </div>
 
-          <p className="font-['Poppins',sans-serif] text-black text-[16px] sm:text-[17px] md:text-[18px] lg:text-[20px] leading-relaxed mb-6">
-            We only see patients on Saturday mornings, and there is a waiting
-            list for every slot. When someone misses an appointment without
-            telling us, that time cannot go to anyone else.
-          </p>
-
-          <div className="bg-[#00356b]/5 border-l-4 border-[#00356b] px-5 py-5 md:px-6 md:py-6">
-            <p className="font-['Poppins',sans-serif] text-black text-[16px] sm:text-[17px] md:text-[18px] leading-relaxed">
-              <span className="font-semibold">Our no-show policy:</span> if you
-              miss{" "}
-              <span className="font-semibold">
-                3 or more appointments in a row
-              </span>{" "}
-              without letting us know, we will not be able to reschedule you at
-              HAVEN.
-            </p>
-          </div>
-
-          <p className="font-['Poppins',sans-serif] text-black text-[16px] sm:text-[17px] md:text-[18px] leading-relaxed mt-6">
-            Cancelling is easy and there is no penalty for it. Reply to the
-            automated appointment reminder you receive, or call us as soon as you
-            know, even if it is the morning of, and we will find you another
-            time.
-          </p>
-
-          <div className="flex flex-col sm:flex-row flex-wrap gap-4 mt-8">
+          <p className="font-['Poppins',sans-serif] text-black text-[16px] sm:text-[17px] md:text-[18px] lg:text-[20px] leading-relaxed">
+            Call us at{" "}
             <a
               href="tel:2032000673"
-              className="inline-flex items-center justify-center gap-2 bg-[#00356b] text-white font-['Poppins',sans-serif] font-semibold text-[16px] md:text-[17px] px-7 py-3.5 hover:bg-[#00356b]/90 transition-colors"
+              className="text-[#00356b] font-semibold underline hover:no-underline"
             >
-              <Phone className="w-4 h-4 md:w-5 md:h-5 shrink-0" />
               (203) 200-0673
             </a>
+            . Refer to our{" "}
             <Link
               href="/visitor-guide#no-show-policy"
-              className="inline-flex items-center justify-center border border-[#00356b] text-[#00356b] font-['Poppins',sans-serif] font-semibold text-[16px] md:text-[17px] px-7 py-3.5 hover:bg-[#00356b] hover:text-white transition-colors"
+              className="text-[#00356b] font-semibold underline hover:no-underline"
             >
-              Read the full policy
+              full no-show policy
             </Link>
-          </div>
+            .
+          </p>
         </div>
       </div>
     </section>

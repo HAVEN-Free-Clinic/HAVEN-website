@@ -17,6 +17,7 @@ const aboutDropdownItems = [
   { label: "Goetsch Endowment", to: "/about/endowment" },
   { label: "Newsletter", to: "/about/newsletter" },
   { label: "News", to: "/about/news" },
+  { label: "Contributions & Credits", to: "/about/credits" },
 ];
 
 /*

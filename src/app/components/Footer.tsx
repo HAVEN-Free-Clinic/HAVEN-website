@@ -13,7 +13,7 @@ export function Footer() {
         <div className="max-w-[1400px] mx-auto px-6 md:px-12 lg:px-16 py-3.5 flex items-center justify-center gap-2.5 text-center">
           <CalendarClock className="w-4 h-4 md:w-5 md:h-5 text-white/80 shrink-0" />
           <p className="font-['Poppins',sans-serif] text-white/90 text-[13px] md:text-[15px]">
-            New patients can expect a wait of approximately 1 month for a first appointment.
+            New patients can expect a wait of approximately 2 months for a first appointment.
           </p>
         </div>
       </div>
@@ -66,9 +66,6 @@ export function Footer() {
                   </span>
                 ))}
               </p>
-              <p className="font-['Poppins',sans-serif] text-white/70 text-[14px] md:text-[15px] mt-2">
-                Free parking in the Howard Avenue Garage
-              </p>
             </div>
 
             {/* Hours */}
@@ -109,24 +106,6 @@ export function Footer() {
               <Phrase>{link.label}</Phrase>
             </Link>
           ))}
-        </div>
-
-        {/* Design credit */}
-        <div className="mt-6 pt-6 border-t border-white/20 text-center">
-          <p className="font-['Poppins',sans-serif] text-white/80 text-[14px] md:text-[15px] leading-relaxed max-w-[620px] mx-auto">
-            This site was built under the leadership of Antigone Antonakakis,
-            Jack Carney, and Melody Jiang, in collaboration with{" "}
-            <a
-              href="https://www.dfayale.org/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-white underline hover:no-underline"
-            >
-              Design for America at Yale
-            </a>
-            , whose students shaped how it looks and how patients move through
-            it. We are grateful for their work.
-          </p>
         </div>
 
         {/* Copyright */}

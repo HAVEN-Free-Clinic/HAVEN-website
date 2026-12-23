@@ -48,11 +48,23 @@ export const OG_IMAGE = "/images/og-default.jpg";
 export const OG_IMAGE_ALT =
   "HAVEN Free Clinic: free care for uninsured adults in New Haven. A clinician and a patient at a computer in the clinic.";
 
+/*
+ * Mission statement, verbatim from Article I of the HAVEN bylaws. Shown on the
+ * home page and /about. Do not reword it here; it changes when the bylaws do.
+ */
+export const MISSION_INTRO =
+  "The HAVEN Free Clinic is a student-run health clinic partnered with Yale Medicine and Yale University. Our mission is two-fold:";
+
+export const MISSION_GOALS = [
+  "To serve as a sustainable free clinic that provides uninsured adults in the City of New Haven with primary care, wellness education, and assistance in securing healthcare.",
+  "To educate Yale health professional students about primary care and the value of working in healthcare teams; to allow students to gain experience in community health; and to expose students to the challenges of managing patient care with limited resources.",
+] as const;
+
 export const CLINIC = {
   phone: "(203) 200-0673",
   /** E.164, for tel: links and structured data. */
   phoneE164: "+1-203-200-0673",
-  fax: "+1-203-436-9928",
+  fax: "+1-203-552-2203",
   email: "haven.free.clinic@yale.edu",
   address: {
     building: "Yale Physicians Building",

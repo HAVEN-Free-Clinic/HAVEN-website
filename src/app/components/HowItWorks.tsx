@@ -3,9 +3,8 @@ import { Phone, MapPin, Heart, SquareParking } from "lucide-react";
 import { CALLBACK_WINDOW } from "@/lib/site";
 
 /*
- * Step 2 used to read "Visit the Clinic … nothing to pay", which was wrong
- * twice over: it invited people to turn up before they had an appointment, and
- * "nothing to pay" is not true once a prescription reaches a pharmacy counter.
+ * Step 2 says "confirmed" on purpose, so nobody turns up before they have been
+ * given a time. Cost is covered in the Services section, not here.
  */
 const steps = [
   {
@@ -19,7 +18,7 @@ const steps = [
     icon: MapPin,
     title: "Come to Your Appointment",
     description:
-      "Wait until we have booked you a time, then come to 800 Howard Avenue, Floor 1, in the Yale Physicians Building. No insurance needed. Your visit is free, though you may be asked to help cover a medication at the pharmacy.",
+      "Come to your confirmed appointment at the Yale Physicians Building, Floor 1, 800 Howard Ave.",
   },
   {
     number: "3",
@@ -88,8 +87,8 @@ export function HowItWorks() {
                 Parking is free
               </p>
               <p className="font-['Poppins',sans-serif] text-white/80 text-[15px] sm:text-[16px] md:text-[17px] leading-relaxed">
-                Park at no cost in the Howard Avenue Garage, immediately to the
-                left of the building at 800 Howard Avenue.
+                Park at no cost in the Howard Avenue Garage, attached to the
+                building and located at 790 Howard Ave.
               </p>
             </div>
           </div>

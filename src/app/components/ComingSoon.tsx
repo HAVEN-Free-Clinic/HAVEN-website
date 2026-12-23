@@ -69,7 +69,7 @@ export function ComingSoon() {
               <a href="mailto:haven.free.clinic@yale.edu" className="hover:underline break-all">
                 haven.free.clinic@yale.edu
               </a>
-              <span className="text-[#64748b] text-[12px] mt-1">Fax: (203) 436-9928</span>
+              <span className="text-[#64748b] text-[12px] mt-1">Fax: (203) 552-2203</span>
             </div>
           </div>
         </div>

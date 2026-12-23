@@ -4,7 +4,7 @@ import { Phone } from "lucide-react";
 const stats = [
   { value: "20+", label: "Years Serving New Haven" },
   { value: "3,000+", label: "Patient Visits Per Year" },
-  { value: "100%", label: "Free of Charge" },
+  { value: "$0", label: "Cost of a Visit at HAVEN" },
 ];
 
 export default function HeroBanner() {
