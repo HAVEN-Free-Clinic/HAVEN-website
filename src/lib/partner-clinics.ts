@@ -2,7 +2,7 @@
  * The two community health centers HAVEN patients transition to.
  *
  * These were described in four places — twice on /eligibility alone, once on
- * the Compass page, once in the healthcare guide — with three different
+ * the Compass page (now hidden), once in the healthcare guide — with three different
  * descriptions of the same clinic. A patient reading two of them could not tell
  * whether they were the same organisation.
  *

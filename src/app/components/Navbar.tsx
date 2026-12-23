@@ -33,7 +33,6 @@ const servicesDropdownItems = [
   { label: "Behavioral Health", to: "/services/behavioral-health" },
   { label: "Referrals", to: "/services/referrals" },
   { label: "Patient Navigation", to: "/services/patient-navigation" },
-  { label: "The Compass Program", to: "/services/compass" },
   { label: "Social Services", to: "/services/social-services" },
   { label: "Insurance Counseling", to: "/services/debt-insurance" },
   { label: "Medication Access", to: "/services/medication" },

@@ -7,7 +7,8 @@ import { absoluteUrl } from "@/lib/site";
  * Every indexable route is listed explicitly rather than globbed off the
  * filesystem, because the export has no filesystem access at request time and
  * because a hand-kept list forces a decision about priority for each new page.
- * /impact is deliberately absent — it is a redirect stub, not a destination.
+ * /impact and /services/compass are deliberately absent — they are redirect
+ * stubs, not destinations.
  *
  * Priority is relative within the site only. The pages a prospective patient
  * needs (eligibility, visitor guide, services) outrank the institutional ones.
@@ -37,7 +38,6 @@ const ROUTES: Route[] = [
     changeFrequency: "monthly",
   },
   { path: "/services/patient-care", priority: 0.7, changeFrequency: "yearly" },
-  { path: "/services/compass", priority: 0.7, changeFrequency: "yearly" },
   {
     path: "/services/patient-navigation",
     priority: 0.7,

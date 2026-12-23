@@ -814,7 +814,7 @@ export function SocialServicesContent() {
             Social needs are rarely one-off. The point of screening for them is
             to feed a longer plan.
           </p>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 md:gap-6">
+          <div className="grid grid-cols-1 gap-5 md:gap-6">
             <Link
               href="/services/patient-navigation"
               className="group bg-[#f7f9fc] border border-[#00356b]/15 p-6 md:p-7 hover:border-[#00356b]/40 hover:shadow-md transition-all"
@@ -827,22 +827,6 @@ export function SocialServicesContent() {
                 and makes sure it moves.
               </p>
               <span className="inline-flex items-center gap-1.5 mt-3 font-['Poppins',sans-serif] font-semibold text-[#00356b] text-[14px] md:text-[15px] group-hover:gap-2.5 transition-all">
-                Learn more
-                <ArrowRight className="w-4 h-4" />
-              </span>
-            </Link>
-            <Link
-              href="/services/compass"
-              className="group bg-[#00356b] p-6 md:p-7 hover:bg-[#00356b]/95 hover:shadow-lg transition-all"
-            >
-              <h3 className="font-['Poppins',sans-serif] font-bold text-white text-[17px] md:text-[19px] mb-2">
-                The Compass Program
-              </h3>
-              <p className="font-['Poppins',sans-serif] text-white/85 text-[14px] md:text-[16px] leading-relaxed">
-                Our three-to-five-year program toward permanent coverage and a
-                primary care provider of your own.
-              </p>
-              <span className="inline-flex items-center gap-1.5 mt-3 font-['Poppins',sans-serif] font-semibold text-white text-[14px] md:text-[15px] group-hover:gap-2.5 transition-all">
                 Learn more
                 <ArrowRight className="w-4 h-4" />
               </span>

@@ -28,7 +28,7 @@ export const FAQ_ENTRIES: FaqEntry[] = [
   {
     question: "Who is eligible to be seen at the clinic?",
     answer:
-      "To be eligible for care at HAVEN Free Clinic you must reside in the Greater New Haven area, be between 18 and 65 years old, have no active medical insurance, and not have been seen previously by a local community health clinic. Eligible townships include " +
+      "To be eligible for care at HAVEN Free Clinic you must reside in the Greater New Haven area, be between 18 and 65 years old, have no active medical insurance, and have no current primary care provider. Eligible townships include " +
       `${catchmentSentence()}. ` +
       "Additional criteria may apply and are assessed prior to acceptance.",
   },
@@ -78,11 +78,6 @@ export const FAQ_ENTRIES: FaqEntry[] = [
     question: "What types of medical conditions can you treat?",
     answer:
       "As a student-run clinic, our care is delivered under physician supervision and focused on conditions we can manage safely. We provide primary care for common and chronic conditions including high blood pressure, high cholesterol, asthma and other stable respiratory conditions, preventive care and screenings, and medication management for stable chronic conditions. We care for diabetes that is treated with pills; if you take insulin injections, or your diabetes has reached the point of needing them, we cannot manage that safely at a clinic open one morning a week, and we will help you get set up with a weekday provider who can. We are also not the place for an illness or injury that needs attention today \u2014 a bad flu, a sprain, a fever that will not wait until Saturday is what urgent care and walk-in clinics are for. Active cancer and pregnancy fall outside our scope, and we do not provide pediatric or HIV/AIDS care. If your needs fall outside what we can treat, we will work with you on a warm handoff to the right provider.",
-  },
-  {
-    question: "What is the Compass Program?",
-    answer:
-      "The Compass Program is HAVEN's signature three-to-five-year care navigation program. Beyond managing your health today, we work with you to understand your conditions, connect you with community resources and specialists, and build a roadmap toward permanent healthcare coverage and a long-term primary care provider.",
   },
   {
     question: "What if I don't speak English?",

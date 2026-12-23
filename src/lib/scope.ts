@@ -92,10 +92,6 @@ export const SCOPE_PROVIDES: { group: string; items: ScopeItem[] }[] = [
         detail: "A navigator who stays with you between visits",
       },
       {
-        label: "The Compass Program",
-        detail: "A three-to-five-year path to coverage and a permanent provider",
-      },
-      {
         label: "On-site specialty clinics",
         detail:
           "Dermatology, Nephrology, and Neurology, held on select Saturdays alongside primary care",
@@ -178,7 +174,7 @@ export const SCOPE_OUTSIDE: ScopeItem[] = [
   {
     label: "Being your permanent doctor",
     detail:
-      "This is the limit that shapes all the others. HAVEN is a bridge. Compass exists to hand you off to a provider who will still be there after us.",
+      "This is the limit that shapes all the others. HAVEN is a bridge. We work to hand you off to a provider who will still be there after us.",
   },
 ];
 

@@ -109,7 +109,7 @@ export const CLINIC_HOURS_SENTENCE = `Saturdays, ${CLINIC_HOURS}`;
  * The clinic answers its line on Saturdays and returns calls during the week,
  * so a 24-hour promise was one the volunteers making those calls could not
  * keep. Stated on the home page, the FAQ, the eligibility page, the Visitor
- * Guide, MyChart, Compass and the healthcare guide — every one of which used to
+ * Guide, MyChart and the healthcare guide — every one of which used to
  * write it out by hand — so it lives here and is imported.
  */
 export const CALLBACK_WINDOW = "48 hours";

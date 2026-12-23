@@ -1,11 +1,8 @@
 import Link from "next/link";
 import {
-  Users,
   ClipboardList,
   PhoneCall,
   CalendarCheck,
-  Compass,
-  ArrowRight,
   Check,
   X,
   HeartHandshake,
@@ -14,13 +11,7 @@ import {
 /*
  * Patient Navigation used to have no page of its own: the "Patient Navigator"
  * card on /services pointed at /services/social-services, which never mentions
- * navigation except in passing. Compass lived on that same social services page.
- *
- * The two are now separate pages because they are separate things. Navigation is
- * the ongoing service every patient gets. Compass is the multi-year program a
- * navigator walks you through. The "How this relates to Compass" block below is
- * the load-bearing part — without it the split just reads as two pages saying
- * similar things.
+ * navigation except in passing.
  */
 
 const WHAT_A_NAVIGATOR_DOES = [
@@ -133,7 +124,7 @@ export function PatientNavigationContent() {
       <Divider />
 
       {/* ── Getting a navigator ── */}
-      <div className={`${SECTION} pt-10 md:pt-14 pb-10 md:pb-14`}>
+      <div className={`${SECTION} pt-10 md:pt-14 pb-16 md:pb-20 lg:pb-24`}>
         <div className={INNER}>
           <h2 className="font-['Merriweather',serif] font-bold text-[#00356b] text-[24px] sm:text-[28px] md:text-[32px] lg:text-[36px] mb-4 md:mb-6">
             How You Get a Navigator
@@ -195,57 +186,6 @@ export function PatientNavigationContent() {
                 ))}
               </ul>
             </div>
-          </div>
-        </div>
-      </div>
-
-      <Divider />
-
-      {/* ── Relationship to Compass ── */}
-      <div className={`${SECTION} pt-10 md:pt-14 pb-16 md:pb-20 lg:pb-24`}>
-        <div className={INNER}>
-          <h2 className="font-['Merriweather',serif] font-bold text-[#00356b] text-[24px] sm:text-[28px] md:text-[32px] lg:text-[36px] mb-4 md:mb-6">
-            Navigation and Compass
-          </h2>
-          <p className="font-['Poppins',sans-serif] text-black text-[16px] md:text-[18px] leading-relaxed mb-8 max-w-[760px]">
-            These two go together, and it helps to know which is which.
-          </p>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-6">
-            <div className="border-2 border-[#00356b] p-6 md:p-7">
-              <div className="w-11 h-11 rounded-full bg-[#00356b] flex items-center justify-center mb-4">
-                <Users className="w-5 h-5 text-white" />
-              </div>
-              <h3 className="font-['Poppins',sans-serif] font-bold text-[#00356b] text-[18px] md:text-[20px] mb-2">
-                Patient Navigation
-              </h3>
-              <p className="font-['Poppins',sans-serif] text-black/75 text-[14px] md:text-[16px] leading-relaxed">
-                The ongoing service. A person who keeps your care organized,
-                week to week, for as long as you are our patient. This is what
-                you are reading about now.
-              </p>
-            </div>
-
-            <Link
-              href="/services/compass"
-              className="group bg-[#00356b] p-6 md:p-7 hover:bg-[#00356b]/95 hover:shadow-lg transition-all block"
-            >
-              <div className="w-11 h-11 rounded-full bg-white/15 flex items-center justify-center mb-4">
-                <Compass className="w-5 h-5 text-white" />
-              </div>
-              <h3 className="font-['Poppins',sans-serif] font-bold text-white text-[18px] md:text-[20px] mb-2">
-                The Compass Program
-              </h3>
-              <p className="font-['Poppins',sans-serif] text-white/85 text-[14px] md:text-[16px] leading-relaxed">
-                The destination. A three-to-five-year plan your navigator walks
-                you through, ending with permanent coverage and a primary care
-                provider who is yours after HAVEN.
-              </p>
-              <span className="inline-flex items-center gap-1.5 mt-4 font-['Poppins',sans-serif] font-semibold text-white text-[14px] md:text-[15px] group-hover:gap-2.5 transition-all">
-                How Compass works
-                <ArrowRight className="w-4 h-4 shrink-0" />
-              </span>
-            </Link>
           </div>
 
           <div className="mt-8 border-l-4 border-[#00356b] bg-[#00356b]/5 px-5 py-4">
