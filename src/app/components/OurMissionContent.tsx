@@ -8,7 +8,7 @@ import {
   MapPin,
   Phone,
 } from "lucide-react";
-import { CLINIC_HOURS } from "@/lib/site";
+import { CLINIC_HOURS, MISSION_GOALS, MISSION_INTRO } from "@/lib/site";
 
 export function OurMissionContent() {
   return (
@@ -25,16 +25,17 @@ export function OurMissionContent() {
               Our Mission
             </h2>
 
+            <p className="font-['Poppins',sans-serif] text-black text-[16px] sm:text-[18px] md:text-[20px] leading-relaxed mb-6">
+              {MISSION_INTRO}
+            </p>
+
             <div className="flex flex-col gap-6">
               <div className="flex items-start gap-4">
                 <div className="w-11 h-11 rounded-full bg-[#00356b]/10 flex items-center justify-center shrink-0 mt-1">
                   <Heart className="w-5 h-5 text-[#00356b]" />
                 </div>
                 <p className="font-['Poppins',sans-serif] text-black text-[16px] sm:text-[18px] md:text-[20px] leading-relaxed">
-                  We aim to serve uninsured adults in New Haven by providing safe,
-                  high-quality primary care, wellness education, and social
-                  services, and acting as an avenue toward more sustainable
-                  healthcare destinations.
+                  {MISSION_GOALS[0]}
                 </p>
               </div>
 
@@ -43,10 +44,7 @@ export function OurMissionContent() {
                   <GraduationCap className="w-5 h-5 text-[#00356b]" />
                 </div>
                 <p className="font-['Poppins',sans-serif] text-black text-[16px] sm:text-[18px] md:text-[20px] leading-relaxed">
-                  HAVEN also seeks to educate and inspire Yale students through
-                  hands-on community-based care, meaningful partnerships with
-                  patients and professionals, and a commitment to continuous
-                  quality improvement.
+                  {MISSION_GOALS[1]}
                 </p>
               </div>
             </div>
@@ -101,8 +99,8 @@ export function OurMissionContent() {
               </div>
               <p className="font-['Poppins',sans-serif] text-black text-[16px] sm:text-[18px] md:text-[20px] leading-relaxed">
                 HAVEN Free Clinic provides care to uninsured adults aged 18–65 in
-                the Greater New Haven area who have not been seen previously by a
-                local community health clinic.
+                the Greater New Haven area who have no current primary care
+                provider.
               </p>
             </div>
 

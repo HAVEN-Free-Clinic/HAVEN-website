@@ -49,8 +49,8 @@ const whatToExpectItems: AccordionItemData[] = [
         <li>
           When you arrive, check in at the front desk on Floor 1 of the
           Yale Physicians Building at 800 Howard Avenue. Free parking is
-          available in the Howard Avenue Garage, located to the left of the
-          building
+          available in the Howard Avenue Garage, attached to the building
+          at 790 Howard Ave
         </li>
         <li>
           You will complete a brief intake form and have your vitals taken

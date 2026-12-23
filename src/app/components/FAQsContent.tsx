@@ -34,9 +34,7 @@ const faqs: FAQ[] = [
           <li>Reside in the Greater New Haven area</li>
           <li>Be between 18 and 65 years old</li>
           <li>Have no active medical insurance</li>
-          <li>
-            Not have been seen previously by a local community health clinic
-          </li>
+          <li>Have no current primary care provider</li>
         </ul>
         <p className="mt-3 mb-2">Eligible areas to be seen include the following townships:</p>
         {/*
@@ -120,7 +118,7 @@ const faqs: FAQ[] = [
     question: "Where is the clinic located?",
     answer: (
       <p>
-        800 Howard Avenue, New Haven, CT. We are in the Yale Physicians Building. Free parking is available in the Howard Avenue Garage, to the left of the building. For more details, visit our{" "}
+        800 Howard Avenue, New Haven, CT. We are in the Yale Physicians Building. Free parking is available in the Howard Avenue Garage, attached to the building at 790 Howard Ave. For more details, visit our{" "}
         <Link href="/visitor-guide" className="text-[#00356b] underline hover:opacity-80">
           visitor guide
         </Link>
@@ -188,18 +186,6 @@ const faqs: FAQ[] = [
           for each thing we cannot.
         </p>
       </div>
-    ),
-  },
-  {
-    question: "What is the Compass Program?",
-    answer: (
-      <p>
-        The Compass Program is HAVEN&apos;s signature three-to-five-year care navigation program. Beyond managing your health today, we work with you to understand your conditions, connect you with community resources and specialists, and build a roadmap toward permanent healthcare coverage and a long-term primary care provider. Ask your care team how to enroll, or learn more on our{" "}
-        <Link href="/services/compass" className="text-[#00356b] underline hover:opacity-80">
-          Compass page
-        </Link>
-        .
-      </p>
     ),
   },
   {

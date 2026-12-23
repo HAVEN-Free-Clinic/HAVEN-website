@@ -37,13 +37,11 @@ const CRITERIA = [
     question: "Are you currently uninsured (no health insurance)?",
   },
   {
-    id: "prior-care",
+    id: "primary-care",
     icon: Stethoscope,
-    title: "Previous Clinic Care",
-    description:
-      "Have not been seen previously by a local community health clinic",
-    question:
-      "Is it true that you have not been seen previously by a local community health clinic?",
+    title: "Primary Care Provider",
+    description: "No current primary care provider",
+    question: "Are you currently without a primary care provider?",
   },
   {
     id: "location",

@@ -3,7 +3,7 @@ import {
   Check,
   X,
   ArrowRight,
-  Compass,
+  Users,
   Phone,
   ShieldAlert,
   Building2,
@@ -354,7 +354,7 @@ export function ScopeOfCareContent() {
 
             <div className="bg-[#f7f9fc] border border-[#00356b]/15 p-6">
               <div className="w-11 h-11 rounded-full bg-[#00356b]/10 flex items-center justify-center mb-4">
-                <Compass className="w-5 h-5 text-[#00356b]" />
+                <Users className="w-5 h-5 text-[#00356b]" />
               </div>
               <h3 className="font-['Poppins',sans-serif] font-bold text-[#00356b] text-[17px] md:text-[18px] mb-2">
                 You are already our patient

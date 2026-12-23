@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { Calendar, Phone, Stethoscope } from "lucide-react";
+import { HUB_ORIGIN } from "@/lib/hub";
 import { CALLBACK_WINDOW, CLINIC_HOURS } from "@/lib/site";
 
 /* ─── Types ─── */
@@ -22,36 +23,11 @@ interface ClinicDay {
  * client bundle -- so every visitor was shipped a live Airtable credential in
  * order to render four dates. The Hub endpoint is public and read-only and needs
  * no token at all.
- *
- * Hard-coded default rather than a required env var, deliberately. The old
- * Airtable vars were never set in the deploy workflow, so the section silently
- * showed its fallback in production for as long as it existed. A public URL is
- * not a secret, so the working value belongs in the source where it cannot be
- * forgotten; the env var stays as an override for pointing a preview build at
- * staging.
  */
-const HUB_ORIGIN =
-  process.env.NEXT_PUBLIC_HAVEN_HUB_URL ?? "https://hub.havenfreeclinic.org";
-
 const SCHEDULE_URL = `${HUB_ORIGIN}/api/public/clinic-days?limit=4`;
 
 /** The clinic runs one session a week, at the same hours every week. */
 const DEFAULT_HOURS = CLINIC_HOURS;
-
-/*
- * The clinics that run alongside primary care on select Saturdays.
- *
- * Reproductive Health (RHD) belongs here even though it is a HAVEN department
- * rather than an outside specialty: the cards below tell patients which
- * departments are open on a given day, and leaving RHD out of the list made
- * that answer wrong for anyone waiting on a reproductive health visit.
- */
-const SPECIALTY_CLINICS = [
-  "Nephrology",
-  "Neurology",
-  "Dermatology",
-  "Reproductive Health (RHD)",
-] as const;
 
 /* ─── Parsing ─── */
 
@@ -271,46 +247,6 @@ export function ClinicSchedule() {
               ))}
             </div>
           )}
-
-          {/*
-            Kept even when the dates above are live. The cards only cover the next
-            four Saturdays, so a patient waiting on the derm clinic six weeks out
-            still needs to know the rotation exists and who to ask.
-          */}
-          <div className="mt-10 md:mt-12 bg-[#f7f9fc] border border-[#00356b]/10 border-l-4 border-l-[#00356b] p-6 md:p-8">
-            <div className="flex items-center gap-3 mb-3">
-              <Stethoscope className="w-5 h-5 md:w-6 md:h-6 text-[#00356b] shrink-0" />
-              <h3 className="font-['Merriweather',serif] font-semibold text-[#00356b] text-[18px] sm:text-[20px] md:text-[22px]">
-                Specialty clinics on select Saturdays
-              </h3>
-            </div>
-            <p className="font-['Poppins',sans-serif] text-black text-[15px] sm:text-[16px] md:text-[17px] leading-relaxed mb-5">
-              Alongside primary care, HAVEN runs rotating specialty clinics on
-              particular Saturdays, staffed by attending specialists:
-            </p>
-            <ul className="flex flex-wrap gap-2 md:gap-2.5 mb-5">
-              {SPECIALTY_CLINICS.map((specialty) => (
-                <li
-                  key={specialty}
-                  className="font-['Poppins',sans-serif] text-[#00356b] text-[13px] sm:text-[14px] md:text-[15px] bg-white border border-[#00356b]/20 px-3 py-1.5"
-                >
-                  {specialty}
-                </li>
-              ))}
-            </ul>
-            <p className="font-['Poppins',sans-serif] text-black/70 text-[14px] sm:text-[15px] leading-relaxed">
-              Which specialty runs on which Saturday changes through the term. Any
-              date above shows the clinic running that day. For dates further out,
-              ask your care team or call{" "}
-              <a
-                href="tel:2032000673"
-                className="text-[#00356b] underline hover:opacity-80"
-              >
-                (203) 200-0673
-              </a>
-              .
-            </p>
-          </div>
         </div>
       </div>
     </section>

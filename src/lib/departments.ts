@@ -103,8 +103,7 @@ export const DEPARTMENT_GROUPS: DepartmentGroup[] = [
         name: "Care Coordination: Transfer of Care",
         role: "The warm handoff when you are ready to leave HAVEN.",
         detail:
-          "Transfer of Care volunteers walk patients through moving to a permanent primary care provider: discussing the process, calling outside clinics to establish appointments, and coordinating with every HAVEN department involved in your care so nothing is dropped in the transition. This is the closing stage of the Compass Program.",
-        href: "/services/compass",
+          "Transfer of Care volunteers walk patients through moving to a permanent primary care provider: discussing the process, calling outside clinics to establish appointments, and coordinating with every HAVEN department involved in your care so nothing is dropped in the transition.",
       },
       {
         slug: "referrals",

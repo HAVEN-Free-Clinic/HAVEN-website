@@ -5,11 +5,8 @@ import { CATCHMENT_TOWNS } from "@/lib/catchment";
 const criteria = [
   { icon: User, text: "Between 18 and 65 years old" },
   { icon: MapPin, text: "Reside in the Greater New Haven area" },
-  { icon: ShieldCheck, text: "Currently uninsured" },
-  {
-    icon: Stethoscope,
-    text: "Have not been seen previously by a local community health clinic",
-  },
+  { icon: ShieldCheck, text: "No current health insurance" },
+  { icon: Stethoscope, text: "No current primary care provider" },
 ];
 
 export function WhoWeServe() {
@@ -79,15 +76,14 @@ export function WhoWeServe() {
               ))}
             </ul>
             <p className="font-['Poppins',sans-serif] text-black/70 text-[14px] sm:text-[15px] leading-relaxed mt-5">
-              Not on the list but nearby? Call us at{" "}
+              Not on the list or have questions? Call us at{" "}
               <a
                 href="tel:2032000673"
                 className="text-[#00356b] underline hover:opacity-80"
               >
                 (203) 200-0673
-              </a>{" "}
-              anyway. We would rather talk it through than have you assume the
-              answer is no.
+              </a>
+              .
             </p>
           </div>
 

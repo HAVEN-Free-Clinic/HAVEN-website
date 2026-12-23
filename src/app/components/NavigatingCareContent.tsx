@@ -7,7 +7,6 @@ import {
   Ambulance,
   Stethoscope,
   HeartPulse,
-  Compass,
   HeartHandshake,
   Building2,
   Clock3,
@@ -201,7 +200,7 @@ const LEVELS: Level[] = [
     summary:
       "Free primary care every Saturday. No insurance needed. A bridge to the rest of the system, not a permanent home.",
     bestFor:
-      "Uninsured adults aged 18 to 65 in Greater New Haven who have not been seen previously by a local community health clinic and meet our eligibility criteria.",
+      "Uninsured adults aged 18 to 65 in Greater New Haven who have no current primary care provider and meet our eligibility criteria.",
     cost: (
       <>
         <span className="font-semibold">
@@ -231,12 +230,12 @@ const LEVELS: Level[] = [
         and leave a voicemail. Please allow at least {CALLBACK_WINDOW} for a
         return call. Our clinic runs Saturday mornings, and{" "}
         <span className="font-semibold">
-          the Compass Program works with you toward permanent coverage and a
-          weekday provider you keep after us.
+          we work with you toward permanent coverage and a weekday provider you
+          keep after us.
         </span>
       </>
     ),
-    icon: Compass,
+    icon: HeartHandshake,
     accent: "blue",
     highlight: true,
   },
@@ -655,8 +654,7 @@ export function NavigatingCareContent() {
             </h2>
             <p className="font-['Poppins',sans-serif] text-white/85 text-[15px] md:text-[17px] leading-relaxed mb-8 max-w-[680px]">
               If you are uninsured, between 18 and 65, living in Greater New
-              Haven, and have not been seen before by a local community health
-              clinic, start with us.
+              Haven, and have no current primary care provider, start with us.
             </p>
             <div className="flex flex-col sm:flex-row flex-wrap gap-4">
               <Link
